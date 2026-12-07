@@ -1,4 +1,5 @@
 ---
+piano: 2
 colore: "#5B2F91"
 sigla: "NA"
 title: "NAO"

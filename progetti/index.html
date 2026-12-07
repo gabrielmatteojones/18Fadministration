@@ -2,12 +2,9 @@
 layout: default
 title: Progetti
 ---
-<section class="band"><div class="container">
-  <h1 class="display mb-4">Progetti</h1>
-  <div class="row g-3">
-    {% assign pr = site.progetti | sort: "ordine" %}
-    {% for p in pr %}<div class="col-12 col-md-6 col-lg-4"><a class="tile" style="background:{{ p.colore }}" href="{{ p.url | relative_url }}">
-      <span class="sigla">{{ p.sigla }}</span><h3>{{ p.title }}</h3><small>{{ p.descrizione }}</small>
-      {% if p.sito != "" %}<span class="tag">Sito dedicato</span>{% endif %}</a></div>{% endfor %}
-  </div>
-</div></section>
+<section class="plate"><div class="container"><h1 class="display mb-4">Progetti</h1>{% include directory.html %}</div></section>
+<section class="band"><div class="container"><div class="row g-4">
+  {% assign pr = site.progetti | sort: "piano" | reverse %}
+  {% for p in pr %}<div class="col-12 col-md-6"><a class="door d-block text-decoration-none text-reset" style="border-left-color:{{ p.colore }}" href="{{ p.url | relative_url }}">
+    <h2 class="h4">Piano {{ p.piano }} · {{ p.title }}</h2><p class="mb-0">{{ p.descrizione }}</p></a></div>{% endfor %}
+</div></div></section>

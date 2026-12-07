@@ -4,7 +4,9 @@ title: Contatti
 ---
 <section class="band"><div class="container"><div class="col-lg-7 px-0">
   <h1 class="display mb-3">Contatti</h1>
-  <p class="lead">Scrivici: rispondiamo appena possibile.</p>
-  <p><a class="btn btn-accent btn-lg" href="mailto:{{ site.data.gruppo.email }}">{{ site.data.gruppo.email }}</a></p>
-  <p>Per un progetto specifico, apri la <a href="{{ '/progetti/' | relative_url }}">sua pagina</a> e scrivi al responsabile.</p>
+  <p class="lead">Scrivi a 18F: ti rispondiamo appena possibile.</p>
+  <p><a class="btn btn-primary btn-lg" href="mailto:{{ site.data.gruppo.email }}">{{ site.data.gruppo.email }}</a></p>
+  <h2 class="h4 mt-5">A chi scrivere</h2>
+  <ul>{% for p in site.progetti %}<li>{{ p.title }}: {{ p.responsabile }}</li>{% endfor %}</ul>
+  <p>Per richieste su resi, contratti, accesso agli atti e altro, consulta la pagina degli <a href="{{ '/uffici/' | relative_url }}">uffici</a>.</p>
 </div></div></section>

@@ -1,4 +1,5 @@
 ---
+piano: 5
 colore: "#0A3D91"
 sigla: "AG"
 title: "Area Gabriel"

@@ -19,3 +19,4 @@ defaults:
     values: { layout: progetto }
 
 permalink: /notizie/:year/:month/:title/
+plugins: [jekyll-sitemap, jekyll-feed]

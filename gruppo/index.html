@@ -2,17 +2,17 @@
 layout: default
 title: Il gruppo
 ---
-{% assign g = site.data.gruppo %}{% assign pr = site.progetti | sort: "ordine" %}
+{% assign g = site.data.gruppo %}{% assign pr = site.progetti | sort: "piano" | reverse %}
 <section class="band"><div class="container">
-  <h1 class="display mb-4">Il gruppo</h1>
+  <h1 class="display mb-3">Il gruppo</h1>
   <p class="lead col-lg-8 px-0">{{ g.intro }}</p>
-  <h2 class="mt-5">Organigramma</h2>
+  <h2 class="mt-5">Organigramma {{ g.anno }}</h2>
   <div class="org">
     <div class="box top"><strong>Consiglio di Amministrazione</strong><br>{{ g.presidente }}, Presidente</div>
     <div class="box top"><strong>{{ g.nome }} ({{ g.anno }})</strong><br>{{ g.responsabile }}, Responsabile</div>
     <div class="cols">
       <div class="box"><h3 class="h5">Uffici interni</h3><ul>{% for u in site.data.uffici %}<li><a href="{{ '/uffici/' | relative_url }}#{{ u.nome | slugify }}">{{ u.nome }}</a></li>{% endfor %}</ul></div>
-      <div class="box"><h3 class="h5">Progetti</h3><ul>{% for p in pr %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a> &mdash; {{ p.responsabile }}</li>{% endfor %}</ul></div>
+      <div class="box"><h3 class="h5">Progetti</h3><ul>{% for p in pr %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a>, {{ p.responsabile }}</li>{% endfor %}</ul></div>
     </div>
   </div>
 </div></section>

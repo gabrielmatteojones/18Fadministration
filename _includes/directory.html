@@ -1,0 +1,10 @@
+{% assign pr = site.progetti | sort: "piano" | reverse %}
+<table><caption>Guida ai piani</caption><tbody>
+{% for p in pr %}<tr>
+  <th scope="row" class="fl">{{ p.piano }}</th>
+  <td><a class="nm" href="{{ p.url | relative_url }}">{{ p.title }}</a></td>
+  <td class="resp">{{ p.responsabile }}</td>
+  <td>{% if p.sito != "" %}<span class="badge-s">Sito dedicato</span>{% endif %}</td>
+</tr>{% endfor %}
+<tr><th scope="row" class="fl">T</th><td><a class="nm" href="{{ '/uffici/' | relative_url }}">Uffici interni</a></td><td class="resp">Servizi del gruppo</td><td></td></tr>
+</tbody></table>

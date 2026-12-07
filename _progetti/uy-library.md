@@ -1,4 +1,5 @@
 ---
+piano: 1
 colore: "#A64B00"
 sigla: "UY"
 title: "UY Library"

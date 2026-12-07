@@ -1,4 +1,5 @@
 ---
+piano: 4
 colore: "#B3202F"
 sigla: "PP"
 title: "Progetto Playbook"

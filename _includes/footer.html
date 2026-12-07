@@ -15,6 +15,6 @@
         <ul class="list-unstyled">{% assign pr = site.progetti | sort: "ordine" %}{% for p in pr %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>{% endfor %}</ul>
       </div>
     </div>
-    <p class="small mt-4 mb-0">&copy; {{ site.data.gruppo.anno }} {{ site.data.gruppo.nome }}</p>
+    <p class="small mt-4 mb-0"><a href="{{ '/accessibilita/' | relative_url }}">Accessibilità</a> &middot; &copy; {{ site.data.gruppo.anno }} {{ site.data.gruppo.nome }}</p>
   </div>
 </footer>
