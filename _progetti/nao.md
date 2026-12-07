@@ -1,4 +1,6 @@
 ---
+colore: "#5B2F91"
+sigla: "NA"
 title: "NAO"
 ordine: 4
 responsabile: "Giuseppe Petralia"

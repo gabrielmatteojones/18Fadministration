@@ -1,4 +1,6 @@
 ---
+colore: "#A64B00"
+sigla: "UY"
 title: "UY Library"
 ordine: 5
 responsabile: "Manuel Cardon"

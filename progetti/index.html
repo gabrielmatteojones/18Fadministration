@@ -2,18 +2,12 @@
 layout: default
 title: Progetti
 ---
-<h1>Progetti</h1>
-<div class="row mt-4">
-  {% assign progetti = site.progetti | sort: "ordine" %}
-  {% for p in progetti %}
-  <div class="col-12 col-md-6 col-lg-4">
-    <div class="card-wrapper card-space"><div class="card card-bg no-after"><div class="card-body">
-      <h2 class="card-title h5">{{ p.title }}</h2>
-      <p class="card-text">{{ p.descrizione }}</p>
-      <p class="small mb-3">Responsabile: {{ p.responsabile }}</p>
-      <a class="read-more" href="{{ p.url | relative_url }}"><span class="text">Apri la pagina</span></a>
-      {% if p.sito != "" %}<a class="btn btn-outline-primary btn-sm ms-3" href="{{ p.sito }}" rel="noopener">Sito dedicato</a>{% endif %}
-    </div></div></div>
+<section class="band"><div class="container">
+  <h1 class="display mb-4">Progetti</h1>
+  <div class="row g-3">
+    {% assign pr = site.progetti | sort: "ordine" %}
+    {% for p in pr %}<div class="col-12 col-md-6 col-lg-4"><a class="tile" style="background:{{ p.colore }}" href="{{ p.url | relative_url }}">
+      <span class="sigla">{{ p.sigla }}</span><h3>{{ p.title }}</h3><small>{{ p.descrizione }}</small>
+      {% if p.sito != "" %}<span class="tag">Sito dedicato</span>{% endif %}</a></div>{% endfor %}
   </div>
-  {% endfor %}
-</div>
+</div></section>

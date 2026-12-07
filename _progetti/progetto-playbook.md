@@ -1,4 +1,6 @@
 ---
+colore: "#B3202F"
+sigla: "PP"
 title: "Progetto Playbook"
 ordine: 2
 responsabile: "Gabriel Jones"

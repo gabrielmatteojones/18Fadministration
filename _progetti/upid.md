@@ -1,4 +1,6 @@
 ---
+colore: "#006B4A"
+sigla: "UP"
 title: "UPID"
 ordine: 3
 responsabile: "Alex Cattà"

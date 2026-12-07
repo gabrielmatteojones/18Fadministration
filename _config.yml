@@ -13,5 +13,9 @@ collections:
     permalink: /progetti/:name/
 
 defaults:
+  - scope: { path: "", type: "posts" }
+    values: { layout: post }
   - scope: { path: "", type: "progetti" }
     values: { layout: progetto }
+
+permalink: /notizie/:year/:month/:title/

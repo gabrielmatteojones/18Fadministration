@@ -1,4 +1,6 @@
 ---
+colore: "#0A3D91"
+sigla: "AG"
 title: "Area Gabriel"
 ordine: 1
 responsabile: "Gabriel Jones"
