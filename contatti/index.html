@@ -2,11 +2,8 @@
 layout: default
 title: Contatti
 ---
-<section class="band"><div class="container"><div class="col-lg-7 px-0">
-  <h1 class="display mb-3">Contatti</h1>
-  <p class="lead">Scrivi a 18F: ti rispondiamo appena possibile.</p>
-  <p><a class="btn btn-primary btn-lg" href="mailto:{{ site.data.gruppo.email }}">{{ site.data.gruppo.email }}</a></p>
-  <h2 class="h4 mt-5">A chi scrivere</h2>
+<section class="sec"><div class="wrap"><h1>Contatti</h1><p class="lead">Scrivi a 18F: ti rispondiamo appena possibile.</p>
+  <p><a class="btn lit" href="mailto:{{ site.data.gruppo.email }}">{{ site.data.gruppo.email }}</a></p>
+  <h2 style="margin-top:3rem">A chi scrivere</h2>
   <ul>{% for p in site.progetti %}<li>{{ p.title }}: {{ p.responsabile }}</li>{% endfor %}</ul>
-  <p>Per richieste su resi, contratti, accesso agli atti e altro, consulta la pagina degli <a href="{{ '/uffici/' | relative_url }}">uffici</a>.</p>
-</div></div></section>
+  <p style="margin-top:1rem">Per resi, contratti, accesso agli atti e altro, vedi gli <a href="{{ '/uffici/' | relative_url }}">uffici</a>.</p></div></section>

@@ -1,4 +1,4 @@
-# Sito 18F (Jekyll + Bootstrap Italia)
+# Sito 18F (Jekyll, CSS scritto a mano)
 
     bundle install
     bundle exec jekyll serve
@@ -8,4 +8,3 @@
 - `_progetti/*.md`: un file per progetto. Se `sito` è valorizzato appare il pulsante al sito dedicato, altrimenti "nessun sito dedicato".
 - `_posts/`: notizie (di esempio)
 - `_data/menu.yml`: voci del menu; `_data/gruppo.yml`: testi e contatti
-- Versione di Bootstrap Italia: `bootstrap_italia_version` in `_config.yml`.

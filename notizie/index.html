@@ -2,8 +2,5 @@
 layout: default
 title: Notizie
 ---
-<section class="band news"><div class="container"><h1 class="display mb-4">Notizie</h1>
-  <div class="row g-4">{% for post in site.posts %}<div class="col-12 col-md-6 col-lg-4"><a class="item" href="{{ post.url | relative_url }}">
-    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d/%m/%Y" }}</time>
-    <h2 class="h5 mt-2">{{ post.title }}</h2><p>{{ post.excerpt | strip_html | truncate: 140 }}</p></a></div>{% endfor %}</div>
-</div></section>
+<section class="sec"><div class="wrap"><h1>Notizie</h1><div class="grid g3" style="margin-top:2rem">{% for post in site.posts %}<a class="item" href="{{ post.url | relative_url }}">
+  <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d/%m/%Y" }}</time><h2 style="font-size:1.4rem">{{ post.title }}</h2><p>{{ post.excerpt | strip_html | truncate: 140 }}</p></a>{% endfor %}</div></div></section>

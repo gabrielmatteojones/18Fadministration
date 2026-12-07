@@ -1,20 +1,16 @@
 ---
 layout: default
 ---
-<section class="cover" style="--c:{{ page.colore }}"><div class="container">
-  <a class="text-white" href="{{ '/progetti/' | relative_url }}">&larr; Guida ai piani</a>
-  <div class="fl mt-3" aria-label="Piano {{ page.piano }}">{{ page.piano }}</div>
-  <h1 class="display">{{ page.title }}</h1>
-  <p class="lead">{{ page.descrizione }}</p>
-  <p>Responsabile: <strong>{{ page.responsabile }}</strong></p>
+<section class="cover" style="--c:{{ page.colore }}"><div class="wrap">
+  <a href="{{ '/progetti/' | relative_url }}">&larr; Guida ai piani</a>
+  <div class="fl" role="img" aria-label="Piano {{ page.piano }}">{{ page.piano }}</div>
+  <h1>{{ page.title }}</h1><p class="lead">{{ page.descrizione }}</p><p>Responsabile: <strong>{{ page.responsabile }}</strong></p>
 </div></section>
-<section class="band"><div class="container">
-  <div class="col-lg-8 px-0">{{ content }}</div>
-  {% if page.sottoprogetti %}<h2 class="mt-5">Sottoprogetti</h2>
-  <div class="row g-3">{% for s in page.sottoprogetti %}<div class="col-12 col-md-4"><div class="door" style="border-left-color:{{ page.colore }}">
-    <h3 class="h5">{{ s.nome }}</h3>
-    {% if s.sito != "" %}<a class="btn btn-outline-primary btn-sm" href="{{ s.sito }}" rel="noopener">Vai al sito</a>{% else %}<p class="small mb-0">Nessun sito dedicato.</p>{% endif %}
-  </div></div>{% endfor %}</div>{% endif %}
-  <div class="mt-5">{% if page.sito != "" %}<a class="btn btn-primary btn-lg" href="{{ page.sito }}" rel="noopener">Vai al sito di {{ page.title }}</a>
+<section class="sec"><div class="wrap">
+  {{ content }}
+  {% if page.sottoprogetti %}<h2 style="margin-top:2.5rem">Sottoprogetti</h2>
+  <div class="grid g3">{% for s in page.sottoprogetti %}<div class="door" style="border-left-color:{{ page.colore }}"><h3>{{ s.nome }}</h3>
+    {% if s.sito != "" %}<a class="btn" href="{{ s.sito }}" rel="noopener">Vai al sito</a>{% else %}<p class="small">Nessun sito dedicato.</p>{% endif %}</div>{% endfor %}</div>{% endif %}
+  <div style="margin-top:2.5rem">{% if page.sito != "" %}<a class="btn lit" href="{{ page.sito }}" rel="noopener">Vai al sito di {{ page.title }}</a>
   {% else %}<p>{{ page.title }} non ha un sito dedicato: tutte le informazioni sono su questa pagina.</p>{% endif %}</div>
 </div></section>

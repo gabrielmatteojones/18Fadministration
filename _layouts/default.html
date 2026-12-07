@@ -3,20 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-italia@{{ site.bootstrap_italia_version }}/dist/css/bootstrap-italia.min.css">
-  <link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
+  <title>{% if page.title and page.url != '/' %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=JetBrains+Mono:wght@700&display=swap">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  {% feed_meta %}
 </head>
 <body>
-  <a class="visually-hidden-focusable" href="#main">Vai al contenuto</a>
+  <a class="skip" href="#main">Vai al contenuto</a>
   {% include header.html %}
-  <main id="main" class="py-5">
-    <div class="container">
-      {{ content }}
-    </div>
-  </main>
+  <main id="main">{{ content }}</main>
   {% include footer.html %}
-  <script>window.__PUBLIC_PATH__ = "https://cdn.jsdelivr.net/npm/bootstrap-italia@{{ site.bootstrap_italia_version }}/dist/fonts"</script>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap-italia@{{ site.bootstrap_italia_version }}/dist/js/bootstrap-italia.bundle.min.js"></script>
 </body>
 </html>

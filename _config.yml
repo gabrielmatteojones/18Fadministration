@@ -4,8 +4,6 @@ lang: it
 baseurl: ""   # su GitHub Pages in sottocartella: "/nome-repo"
 url: ""
 
-# Versione di Bootstrap Italia caricata da CDN
-bootstrap_italia_version: "2.8.0"
 
 collections:
   progetti:

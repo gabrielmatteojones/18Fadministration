@@ -2,8 +2,6 @@
 layout: default
 title: Uffici interni
 ---
-<section class="band"><div class="container">
-  <h1 class="display mb-2">Piano terra: uffici interni</h1>
-  <p class="lead mb-4">Le funzioni che tengono in piedi l'edificio.</p>
-  <div class="row g-4">{% for u in site.data.uffici %}<div class="col-12 col-md-6" id="{{ u.nome | slugify }}"><div class="door"><h2 class="h4">{{ u.nome }}</h2><p class="mb-0">{{ u.descrizione }}</p></div></div>{% endfor %}</div>
+<section class="sec"><div class="wrap"><h1>Piano terra</h1><p class="lead">Gli uffici interni: le funzioni che tengono in piedi l'edificio.</p>
+  <div class="grid g2" style="margin-top:2rem">{% for u in site.data.uffici %}<div class="door" id="{{ u.nome | slugify }}"><h2 style="font-size:1.6rem">{{ u.nome }}</h2><p>{{ u.descrizione }}</p></div>{% endfor %}</div>
 </div></section>
