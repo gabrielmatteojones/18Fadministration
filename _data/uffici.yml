@@ -1,0 +1,13 @@
+# Solo i nomi degli uffici, senza i responsabili.
+- nome: Amministrazione
+  descrizione: Gestione amministrativa e contabile del gruppo.
+- nome: Resi & Assistenza
+  descrizione: Gestione dei resi e supporto a chi ne ha bisogno.
+- nome: Legale
+  descrizione: Consulenza e tutela legale.
+- nome: HR & Inclusività
+  descrizione: Persone, organizzazione e inclusione.
+- nome: Appalti e Contratti Esterni
+  descrizione: Gare, appalti e rapporti contrattuali con soggetti esterni.
+- nome: FOIA & Trasparenza
+  descrizione: Accesso agli atti e pubblicazione delle informazioni.
