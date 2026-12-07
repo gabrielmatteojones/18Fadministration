@@ -1,0 +1,45 @@
+---
+layout: default
+---
+<nav class="breadcrumb-container" aria-label="Percorso">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="{{ '/' | relative_url }}">Il gruppo</a><span class="separator">/</span></li>
+    <li class="breadcrumb-item"><a href="{{ '/progetti/' | relative_url }}">Progetti</a><span class="separator">/</span></li>
+    <li class="breadcrumb-item active" aria-current="page">{{ page.title }}</li>
+  </ol>
+</nav>
+<h1>{{ page.title }}</h1>
+<p class="lead">{{ page.descrizione }}</p>
+<p><strong>Responsabile:</strong> {{ page.responsabile }}</p>
+
+{{ content }}
+
+{% if page.sottoprogetti %}
+<h2 class="h4 mt-5">Sottoprogetti</h2>
+<div class="row">
+  {% for s in page.sottoprogetti %}
+  <div class="col-12 col-md-4">
+    <div class="card-wrapper card-space">
+      <div class="card card-bg no-after">
+        <div class="card-body">
+          <h3 class="card-title h5">{{ s.nome }}</h3>
+          {% if s.sito != "" %}
+            <a class="btn btn-outline-primary btn-sm" href="{{ s.sito }}" rel="noopener">Vai al sito</a>
+          {% else %}
+            <p class="card-text small mb-0">Nessun sito dedicato.</p>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+{% endif %}
+
+<div class="mt-5">
+  {% if page.sito != "" %}
+    <a class="btn btn-primary" href="{{ page.sito }}" rel="noopener">Vai al sito di {{ page.title }}</a>
+  {% else %}
+    <p class="text-muted">{{ page.title }} non ha un sito dedicato: le informazioni sono su questa pagina.</p>
+  {% endif %}
+</div>

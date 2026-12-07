@@ -1,0 +1,40 @@
+---
+layout: default
+title: Il gruppo
+---
+{% assign g = site.data.gruppo %}
+<h1>{{ g.nome }}</h1>
+<p class="lead">{{ site.description }}</p>
+
+<div class="row mt-4">
+  <div class="col-12 col-md-6">
+    <div class="card-wrapper card-space"><div class="card card-bg no-after"><div class="card-body">
+      <h2 class="card-title h5">Consiglio di Amministrazione</h2>
+      <p class="card-text">Presidente: <strong>{{ g.presidente }}</strong></p>
+    </div></div></div>
+  </div>
+  <div class="col-12 col-md-6">
+    <div class="card-wrapper card-space"><div class="card card-bg no-after"><div class="card-body">
+      <h2 class="card-title h5">{{ g.nome }} ({{ g.anno }})</h2>
+      <p class="card-text">Responsabile: <strong>{{ g.responsabile }}</strong></p>
+    </div></div></div>
+  </div>
+</div>
+
+<div class="row mt-4">
+  <div class="col-12 col-md-6">
+    <h2 class="h4">Uffici interni</h2>
+    <ul>
+      {% for u in site.data.uffici %}<li>{{ u.nome }}</li>{% endfor %}
+    </ul>
+    <a class="btn btn-outline-primary" href="{{ '/uffici/' | relative_url }}">Tutti gli uffici</a>
+  </div>
+  <div class="col-12 col-md-6">
+    <h2 class="h4">Progetti</h2>
+    <ul>
+      {% assign progetti = site.progetti | sort: "ordine" %}
+      {% for p in progetti %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>{% endfor %}
+    </ul>
+    <a class="btn btn-primary" href="{{ '/progetti/' | relative_url }}">Tutti i progetti</a>
+  </div>
+</div>

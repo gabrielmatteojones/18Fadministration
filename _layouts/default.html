@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-italia@{{ site.bootstrap_italia_version }}/dist/css/bootstrap-italia.min.css">
+  <link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
+</head>
+<body>
+  <a class="visually-hidden-focusable" href="#main">Vai al contenuto</a>
+  {% include header.html %}
+  <main id="main" class="py-5">
+    <div class="container">
+      {{ content }}
+    </div>
+  </main>
+  {% include footer.html %}
+  <script>window.__PUBLIC_PATH__ = "https://cdn.jsdelivr.net/npm/bootstrap-italia@{{ site.bootstrap_italia_version }}/dist/fonts"</script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap-italia@{{ site.bootstrap_italia_version }}/dist/js/bootstrap-italia.bundle.min.js"></script>
+</body>
+</html>

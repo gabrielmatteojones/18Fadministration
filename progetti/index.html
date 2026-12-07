@@ -1,0 +1,19 @@
+---
+layout: default
+title: Progetti
+---
+<h1>Progetti</h1>
+<div class="row mt-4">
+  {% assign progetti = site.progetti | sort: "ordine" %}
+  {% for p in progetti %}
+  <div class="col-12 col-md-6 col-lg-4">
+    <div class="card-wrapper card-space"><div class="card card-bg no-after"><div class="card-body">
+      <h2 class="card-title h5">{{ p.title }}</h2>
+      <p class="card-text">{{ p.descrizione }}</p>
+      <p class="small mb-3">Responsabile: {{ p.responsabile }}</p>
+      <a class="read-more" href="{{ p.url | relative_url }}"><span class="text">Apri la pagina</span></a>
+      {% if p.sito != "" %}<a class="btn btn-outline-primary btn-sm ms-3" href="{{ p.sito }}" rel="noopener">Sito dedicato</a>{% endif %}
+    </div></div></div>
+  </div>
+  {% endfor %}
+</div>
